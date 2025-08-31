@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto&family=Ruslan+Display&display=swap');
+@import 'tailwindcss';
+
+body {
+	flex-direction: column;
+	justify-content: space-between;
+	width: 1200px;
+	min-height: 100%;
+	margin: 0 auto;
+	background-color: #fff;
+	position: relative;
+}
+
+@layer components {
+	.font-ruslan {
+		font-family: 'Ruslan Display', sans-serif;
+	}
+
+	.header-head {
+		display: flex;
+		justify-content: space-between;
+		position: fixed;
+		top: 0;
+		width: 1000px;
+		height: 120px;
+		padding: 20px 40px;
+		box-shadow: 0 -2px 17px #000;
+		background-color: #a5926a;
+		z-index: 10;
+	}
+
+	.app-color {
+		background-color: #f4f2e7;
+	}
+}
